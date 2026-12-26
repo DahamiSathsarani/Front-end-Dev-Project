@@ -7,7 +7,7 @@ A single-page marketing site for a digital agency, built from a design with plai
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-![Home section of the page](docs/home.jpg)
+![Home section of the page](docs/images/home.jpg)
 
 ## Features
 
@@ -17,7 +17,9 @@ A single-page marketing site for a digital agency, built from a design with plai
 - FAQ list that expands and collapses, with a highlighted open question
 - Footer with technology and service lists
 
-Some sections use placeholder text.
+## Full page
+
+<p align="center"><img src="docs/images/full-page.jpg" alt="The whole page, from the header to the footer" width="640"></p>
 
 ## Run it
 
@@ -37,6 +39,11 @@ Bootstrap, jQuery and the fonts load from a CDN, so you need an internet connect
 | `home.css` | Styles |
 | `home.js` | FAQ open and close behaviour |
 | `Images/` | Logo and section images |
+
+## Known limitations
+
+- The FAQ and some other sections use placeholder text.
+- The buttons and most menu links are for show and don't lead anywhere.
 
 ## Author
 
